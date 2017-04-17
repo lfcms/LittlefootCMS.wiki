@@ -4,9 +4,9 @@
 - Make a new folder, `helloworld`. Enter the folder.
 - Make a new file, `index.php`:
 
-~~~
+```
 Hello World
-~~~
+```
 
 - Add the `helloworld` app to your navigation. (TODO: link to admin interface guide)
 - Visit the new navigation item on the front end.
@@ -16,16 +16,16 @@ Hello World
 
 You can use HTML:
 
-~~~
+```html
 <h1>Hello World</h1>
-~~~
+```
 
 ## PHP
 
 And PHP:
 
-~~~
+```php
 <h1>Hello World</h1>
 <p>Its <?=date('Y-M-d h:m:s');?></p>
-~~~
+```
 
