@@ -10,14 +10,14 @@ LittlefootCMS requires a [LAMP](https://www.google.com/search?q=lamp+tutorial) o
 
 Ideally this will be in softaculous. But here is how you do it manually:
 
-1. 1) Set up a server per the prerequisites above and gain either FTP or Shell acces.
-1. 2) Unzip [littlefoot.zip](http://littlefootcms.com/files/download) to your [document root](https://www.google.com/search?q=document+root) or whatever subfolder you will use for the littlefoot installation..
- 1. 2a) Alternative files: [ [tar.gz](http://littlefootcms.com/files/download/littlefoot.tar.gz) | [-dev.zip](http://littlefootcms.com/files/download/littlefoot-dev.zip) | [-dev.tar.gz](http://littlefootcms.com/files/download/littlefoot-dev.tar.gz) ]
-1. 3) Visit http://YOURDOMAIN.COM/littlefoot/ 
+1. Set up a server per the prerequisites above and gain either FTP or Shell acces.
+    1. Unzip [littlefoot.zip](http://littlefootcms.com/files/download) to your [document root](https://www.google.com/search?q=document+root) or whatever subfolder you will use for the littlefoot installation..
+1. Alternative files: [ [tar.gz](http://littlefootcms.com/files/download/littlefoot.tar.gz) | [-dev.zip](http://littlefootcms.com/files/download/littlefoot-dev.zip) | [-dev.tar.gz](http://littlefootcms.com/files/download/littlefoot-dev.tar.gz) ]
+1. Visit http://YOURDOMAIN.COM/littlefoot/ 
  1. (*replace YOURDOMAIN.COM with your actual domain*)
-1. 4) You will be prompted for MySQL database credentials
- 1. 4a) If you need to create a database in cPanel first, <a href="https://www.google.com/?gws_rd=ssl#q=create+mysql+database+in+cpanel">follow these instructions</a><br />
-1. 5) After entering all the database information, provide an admin password, click Install.
+1. You will be prompted for MySQL database credentials
+ 1. If you need to create a database in cPanel first, <a href="https://www.google.com/?gws_rd=ssl#q=create+mysql+database+in+cpanel">follow these instructions</a><br />
+1. After entering all the database information, provide an admin password, click Install.
 
 You should now be presented with the Littlefoot Admin Interface. Read about how to use it below:
 
