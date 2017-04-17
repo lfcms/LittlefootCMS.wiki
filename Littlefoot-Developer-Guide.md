@@ -7,19 +7,22 @@
 
 ### 2.1. Skins
 
-* [LFCSS: Start Simple](http://littlefootcms.com/theme/)
 * [[Developing Skins]]
 * [[Cheat Sheet]]
 
 ### 2.2. Apps
 
 * [[Set Up Development Environment]]
-* [[Hello World]] \(index.php)
+* [[Hello World]]
 * [[Admin]]
-* [[PHP]]
-* [[Debug]]
-* [[API]] // framework
+* [[Widget]]
+* [[Args]]
 
-### 2.3. Writing Plugins
+### 2.3 LittlefootPHP
+
+* [[ORM]]
+* [[API]]
+
+### 2.4. Writing Plugins
 
 * [[Developing Plugins]]
