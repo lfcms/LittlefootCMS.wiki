@@ -1,1 +1,8 @@
-Welcome to the LittlefootCMS wiki!
+## What is Littlefoot?
+
+Littlefoot is simplicity. LittlefootCMS is a content management system built atop the Littlefoot PHP framework. It includes administrative functions such as user management, theme management, navigation management, and quick access content management through the dashboard. App design is meant to offer basically total control of your output through efficient, standardized resources provided by the framework. Themes are integrated with ease, but we suggest using the Littlefoot CSS framework to mod the default theme into whatever you want!
+
+## Documentation
+
+- [[Littlefoot User Manual]]
+- [[Littlefoot Developer Guide]]
