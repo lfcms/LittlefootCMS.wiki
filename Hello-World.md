@@ -29,3 +29,12 @@ And PHP:
 <p>Its <?=date('Y-M-d h:m:s');?></p>
 ```
 
+## Database Operations
+
+`print_r` the row results of a `SELECT *` on the `lf_actions` table.
+
+```php
+<?php
+pre( (new \LfActions)->getAll() );
+?>
+```
