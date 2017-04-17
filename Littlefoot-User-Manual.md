@@ -32,29 +32,3 @@ There are 6 default administrator sections: Dashboard, Skins, Plugins, Users, AC
 * [[Settings]]
 * [[Store]]
 * [Report Bug](https://github.com/eflip/LittlefootCMS/issues)
-
-## 3. Development
-
-* [Littlefoot PHP Doc](http://littlefootcms.com/docs/namespaces/lf.html)
-* [Littlefoot CSS](http://littlefootcms.com/theme/)
-
-## 4. Tutorials
-
-### 4.1. Skins
-
-* [LFCSS: Start Simple](http://littlefootcms.com/theme/)
-* [[Developing Skins]]
-* [[Cheat Sheet]]
-
-### 4.2. Apps
-
-* [[Set Up Development Environment]]
-* [[Hello World]] \(index.php)
-* [[Admin]]
-* [[PHP]]
-* [[Debug]]
-* [[API]] // framework
-
-### 4.3. Writing Plugins
-
-* [[Developing Plugins]]
