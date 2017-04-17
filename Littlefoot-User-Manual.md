@@ -11,7 +11,7 @@ LittlefootCMS requires a [LAMP](https://www.google.com/search?q=lamp+tutorial) o
 Ideally this will be in softaculous. But here is how you do it manually:
 
 1. Set up a server per the prerequisites above and gain either FTP or Shell acces.
-1. Unzip [littlefoot.zip](http://littlefootcms.com/files/download) to your [document root](https://www.google.com/search?q=document+root) or whatever subfolder you will use for the littlefoot installation..
+1. Unzip [littlefoot.zip](http://littlefootcms.com/files/download) to your [document root](https://www.google.com/search?q=document+root) or whatever subfolder choose to load from.
 1. Alternative files: [ [tar.gz](http://littlefootcms.com/files/download/littlefoot.tar.gz) | [-dev.zip](http://littlefootcms.com/files/download/littlefoot-dev.zip) | [-dev.tar.gz](http://littlefootcms.com/files/download/littlefoot-dev.tar.gz) ]
 1. Visit http://YOURDOMAIN.COM/littlefoot/ 
     1. (*replace YOURDOMAIN.COM with your actual domain*)
