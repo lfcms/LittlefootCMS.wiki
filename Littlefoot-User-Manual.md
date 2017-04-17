@@ -1,14 +1,12 @@
-## Littlefoot Manual
-
 LittlefootCMS is a PHP based content management system built on a lightweight framework.
 
-### 1. Installation
+## 1. Installation
 
-#### 1.1. Prerequisites
+### 1.1. Prerequisites
 
 LittlefootCMS requires a [LAMP](https://www.google.com/search?q=lamp+tutorial) or [WAMP](https://www.google.com/search?q=wamp+tutorial) server running [PHP 5.5 or higher](http://php.net/supported-versions.php). You can either do this your self or [buy web hosting](https://www.google.com/search?q=buy+web+hosting) with it preconfigured.
 
-#### 1.2. Procedure
+### 1.2. Procedure
 
 Ideally this will be in softaculous. But here is how you do it manually:
 
@@ -24,7 +22,7 @@ Ideally this will be in softaculous. But here is how you do it manually:
 You should now be presented with the Littlefoot Admin Interface. Read about how to use it below:
 
 
-### 2. [[Admin Interface]]
+## 2. [[Admin Interface]]
 
 There are 6 default administrator sections: Dashboard, Skins, Plugins, Users, ACL, and Settings. Each of these sections will allow you to manage your website content. Beyond these tools, certain apps may come with an administration section to manage them, which is accessible in the admin just below the built-in systems noted above.
 
@@ -37,20 +35,20 @@ There are 6 default administrator sections: Dashboard, Skins, Plugins, Users, AC
 * [[Store]]
 * [Report Bug](https://github.com/eflip/LittlefootCMS/issues)
 
-### 3. Development
+## 3. Development
 
 * [Littlefoot PHP Doc](http://littlefootcms.com/docs/namespaces/lf.html)
 * [Littlefoot CSS](http://littlefootcms.com/theme/)
 
-### 4. Tutorials
+## 4. Tutorials
 
-#### 4.1. Skins
+### 4.1. Skins
 
 * [LFCSS: Start Simple](http://littlefootcms.com/theme/)
 * [[Developing Skins]]
 * [[Cheat Sheet]]
 
-#### 4.2. Apps
+### 4.2. Apps
 
 * [[Set Up Development Environment]]
 * [[Hello World]] \(index.php)
@@ -59,6 +57,6 @@ There are 6 default administrator sections: Dashboard, Skins, Plugins, Users, AC
 * [[Debug]]
 * [[API]] // framework
 
-#### 4.3. Writing Plugins
+### 4.3. Writing Plugins
 
 * [[Developing Plugins]]
