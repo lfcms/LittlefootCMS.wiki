@@ -6,9 +6,7 @@ LittlefootCMS is a PHP based content management system built on a lightweight fr
 
 LittlefootCMS requires a [LAMP](https://www.google.com/search?q=lamp+tutorial) or [WAMP](https://www.google.com/search?q=wamp+tutorial) server running [PHP 5.5 or higher](http://php.net/supported-versions.php). You can either do this your self or [buy web hosting](https://www.google.com/search?q=buy+web+hosting) with it preconfigured.
 
-### 1.2. Procedure
-
-Ideally this will be in softaculous. But here is how you do it manually:
+### 1.2. Manual Installation
 
 1. Set up a server per the prerequisites above and gain either FTP or Shell acces.
 1. Unzip [littlefoot.zip](http://littlefootcms.com/files/download) to your [document root](https://www.google.com/search?q=document+root) or whatever subfolder choose to load from.
