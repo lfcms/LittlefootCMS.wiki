@@ -20,9 +20,9 @@ LittlefootCMS requires a [LAMP](https://www.google.com/search?q=lamp+tutorial) o
 You should now be presented with the Littlefoot Admin Interface. Read about how to use it below:
 
 
-## 2. [[Admin Interface]]
+## 2. Admin Interface
 
-There are 6 default administrator sections: Dashboard, Skins, Plugins, Users, ACL, and Settings. Each of these sections will allow you to manage your website content. Beyond these tools, certain apps may come with an administration section to manage them, which is accessible in the admin just below the built-in systems noted above.
+There are several cms admin features: Dashboard, Media Skins, Plugins, Users, ACL, and Settings. Each of these features will allow you to manage your website look, feel, and content. Beyond these tools, certain apps may come with an administration section to manage them, which is accessible in the admin navigation just below the core systems.
 
 * [[Dashboard]]
 * [[Skins]]
