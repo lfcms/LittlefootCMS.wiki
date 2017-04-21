@@ -25,6 +25,7 @@ You should now be presented with the Littlefoot Admin Interface. Read about how 
 There are several cms admin features: Dashboard, Media Skins, Plugins, Users, ACL, and Settings. Each of these features will allow you to manage your website look, feel, and content. Beyond these tools, certain apps may come with an administration section to manage them, which is accessible in the admin navigation just below the core systems.
 
 * [[Dashboard]]
+* [[Navigation]]
 * [[Media]]
 * [[Skins]]
 * [[Plugins]]
