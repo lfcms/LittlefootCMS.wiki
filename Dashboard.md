@@ -1,0 +1,1 @@
+Quick widgets provided by the apps' `widget.php`.
