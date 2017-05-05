@@ -13,10 +13,8 @@
 ### 2.2. Apps
 
 * [[Set Up Development Environment]]
-* [[Hello World]]
-* [[Admin]]
-* [[Widget]]
-* [[Args]]
+* [[App Example: Pages]]
+* [[App Example: Blog]]
 
 ### 2.3 LittlefootPHP
 
