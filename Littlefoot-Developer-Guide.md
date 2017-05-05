@@ -1,7 +1,7 @@
 ## 1. Development
 
-* [Littlefoot PHP Doc](http://littlefootcms.com/docs/namespaces/lf.html)
-* [Littlefoot CSS](http://littlefootcms.com/theme/)
+* [LittlefootPHP Framework](http://littlefootcms.com/docs/namespaces/lf.html)
+* [LittlefootCSS](http://littlefootcms.com/theme/)
 
 ## 2. Tutorials
 
@@ -9,18 +9,18 @@
 
 * [[Developing Skins]]
 * [[Cheat Sheet]]
+* Example Skins
+ * [XV](https://github.com/lfcms/XV/blob/development/index.php)
 
 ### 2.2. Apps
 
 * [[Set Up Development Environment]]
-* [[App Example: Pages]]
-* [[App Example: Blog]]
-
-### 2.3 LittlefootPHP
-
-* [[ORM]]
-* [[API]]
+* Example Apps
+ * [Pages](https://github.com/lfcms/Pages/blob/development/index.php)
+ * [Blog](https://github.com/lfcms/Blog/blob/development/index.php)
 
 ### 2.4. Writing Plugins
 
 * [[Developing Plugins]]
+* Example Plugins
+ * [Disqus plugin](https://github.com/lfcms/Disqus)
