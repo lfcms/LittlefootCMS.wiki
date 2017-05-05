@@ -10,14 +10,14 @@
 * [[Developing Skins]]
 * [[Cheat Sheet]]
 * Example Skins
- * [XV](https://github.com/lfcms/XV/blob/development/index.php)
+  * [XV](https://github.com/lfcms/XV/blob/development/index.php)
 
 ### 2.2. Apps
 
 * [[Set Up Development Environment]]
 * Example Apps
- * [Pages](https://github.com/lfcms/Pages/blob/development/index.php)
- * [Blog](https://github.com/lfcms/Blog/blob/development/index.php)
+  * [Pages](https://github.com/lfcms/Pages/blob/development/index.php)
+  * [Blog](https://github.com/lfcms/Blog/blob/development/index.php)
 
 ### 2.4. Writing Plugins
 
