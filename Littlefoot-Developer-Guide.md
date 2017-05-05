@@ -23,4 +23,4 @@
 
 * [[Developing Plugins]]
 * Example Plugins
- * [Disqus plugin](https://github.com/lfcms/Disqus)
+  * [Disqus plugin](https://github.com/lfcms/Disqus)
