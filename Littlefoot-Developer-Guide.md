@@ -1,14 +1,13 @@
 ## 1. Development
 
 * [LittlefootPHP Framework](http://littlefootcms.com/docs/namespaces/lf.html)
-* [LittlefootCSS](http://littlefootcms.com/theme/)
+* [LittlefootCSS Framework](http://littlefootcms.com/theme/)
 
 ## 2. Tutorials
 
 ### 2.1. Skins
 
 * [[Developing Skins]]
-* [[Cheat Sheet]]
 * Example Skins
   * [XV](https://github.com/lfcms/XV/blob/development/index.php)
 
