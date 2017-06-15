@@ -6,3 +6,8 @@ Littlefoot is an aim for simplicity and efficiency. [LittlefootCMS](http://littl
 
 - [[Littlefoot User Manual]]
 - [[Littlefoot Developer Guide]]
+
+## The Team
+
+- [[BIOS]]
+- [[WightDev]]
