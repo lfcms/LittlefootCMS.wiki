@@ -9,5 +9,5 @@ Littlefoot is an aim for simplicity and efficiency. [LittlefootCMS](http://littl
 
 ## The Team
 
-- [[BIOS]]
+- [[bioshazard]]
 - [[WightDev]]
