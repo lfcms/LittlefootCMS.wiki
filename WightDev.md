@@ -1,5 +1,5 @@
 https://github.com/peerpressure
 
-http://wightdev.com/
+http://wightdev.com
 
 - Lead Designer
