@@ -14,6 +14,7 @@
 ### 2.2. Apps
 
 * [[Set Up Development Environment]]
+* [[App Concepts]]
 * Example Apps
   * [Pages](https://github.com/lfcms/Pages/blob/development/index.php)
   * [Blog](https://github.com/lfcms/Blog/blob/development/index.php)
