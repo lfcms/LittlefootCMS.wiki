@@ -1,3 +1,3 @@
 https://github.com/bioshazard
 
-- Creator/Lead Developer
+- Creator/Principle Developer
